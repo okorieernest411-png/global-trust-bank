@@ -1,0 +1,8 @@
+{
+  "name": "Global Trust Bank",
+  "description": "A complete, modern, and professional Demo Online Banking System for demonstration, educational, and portfolio purposes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
